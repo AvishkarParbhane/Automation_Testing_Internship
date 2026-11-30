@@ -1,9 +1,9 @@
 import { BaseClass } from "../BaseLibrary/BaseClass.spec";
 
 
-export class PageObject extends BaseClass{
+export class PageObject extends BaseClass {
 
-        constructor(page, expect){
+    constructor(page, expect) {
         super(page, expect);
         this.Elemnets = this.page.locator("xpath=//h5[text()='Elements']");
         this.TextBox = this.page.locator("xpath=//span[text()='Text Box']");
@@ -35,7 +35,6 @@ export class PageObject extends BaseClass{
     }
 }
 
-   
 
 
-    
+

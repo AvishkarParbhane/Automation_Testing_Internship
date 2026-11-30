@@ -1,9 +1,14 @@
 {
   "name": "demoqasamplepom",
   "version": "1.0.0",
-  "description": "",
+  "description": "End-to-end UI test automation project skeleton for DemoQA built with [Playwright](https://playwright.dev/) and JavaScript, organized for a Page Object Model (POM) architecture.",
   "main": "index.js",
-  "scripts": {},
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -11,5 +16,9 @@
   "devDependencies": {
     "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.11"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1",
+    "playwright-core": "^1.65.1"
   }
 }
