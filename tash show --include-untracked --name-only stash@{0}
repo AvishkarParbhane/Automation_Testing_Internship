@@ -1,0 +1,22 @@
+ POM_simpledesign/.github/workflows/playwright.yml  |  27 [32m+++[m
+ POM_simpledesign/.gitignore                        |   8 [32m+[m
+ POM_simpledesign/README.md                         | 108 [32m+++++++++++[m
+ POM_simpledesign/package-lock.json                 |  79 [32m++++++++[m
+ POM_simpledesign/package.json                      |  15 [32m++[m
+ POM_simpledesign/playwright.config.js              |  83 [32m+++++++++[m
+ .../tests/BaseLibrary/BaseClass.spec.js            |  44 [32m+++++[m
+ .../tests/PageActions/AdminPageActions.spec.js     |  27 [32m+++[m
+ .../PageActions/AdminPageStatusAction.spec.js      | 199 [32m+++++++++++++++++++++[m
+ .../tests/PageActions/LoginPageActions.spec.js     |  20 [32m+++[m
+ .../tests/PageActions/MyinfoPageaction.spec.js     |  74 [32m++++++++[m
+ .../tests/PageObjects/AdminPageObjects.spec.js     |  14 [32m++[m
+ .../PageObjects/AdminPageStatusObject.spec.js      |  85 [32m+++++++++[m
+ .../tests/PageObjects/LoginPageObjects.spec.js     |  12 [32m++[m
+ .../tests/PageObjects/MyinfopageObject.spec.js     |  19 [32m++[m
+ .../TestScripts/AdminPageStatusScript.spec.js      |  93 [32m++++++++++[m
+ .../tests/TestScripts/AdminTestScript.spec.js      |  21 [32m+++[m
+ .../tests/TestScripts/LoginTestScript.spec.js      |  14 [32m++[m
+ .../tests/TestScripts/MyinfoPageScript.spec.js     |  27 [32m+++[m
+ SauceDemoPOMPattern/README.md                      |  95 [32m++++++++++[m
+ package-lock.json                                  |   6 [32m+[m
+ 21 files changed, 1070 insertions(+)

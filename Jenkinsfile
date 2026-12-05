@@ -49,7 +49,7 @@ pipeline {
 
             steps {
 
-                dir('SauceDemoPOM') {
+                dir('SauceDemoPOMPattern') {
 
                     bat 'npm ci'
 
@@ -83,7 +83,7 @@ pipeline {
 
             steps {
 
-                dir('SauceDemoPOM') {
+                dir('SauceDemoPOMPattern') {
 
                     bat 'npx playwright test --reporter=html'
 
@@ -102,7 +102,7 @@ pipeline {
 
         always {
 
-            archiveArtifacts artifacts: 'SauceDemoPOM/playwright-report/**',
+            archiveArtifacts artifacts: 'SauceDemoPOMPattern/playwright-report/**',
                              allowEmptyArchive: true
 
             echo 'Pipeline Execution Completed'
