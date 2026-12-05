@@ -66,7 +66,7 @@ pipeline {
 
             steps {
 
-                dir('SauceDemoPOM') {
+                dir('SauceDemoPOMPattern') {
 
                     bat 'npx playwright install chromium'
 
