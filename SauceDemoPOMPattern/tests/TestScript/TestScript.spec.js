@@ -1,5 +1,5 @@
 const {test, expect} = require('@playwright/test');
-import { PageAction } from '../PageAction/PageAction.spec.js';
+import { PageAction } from '../PageAction/PageAction.js';
 
 require('../Screenshot.js');
 

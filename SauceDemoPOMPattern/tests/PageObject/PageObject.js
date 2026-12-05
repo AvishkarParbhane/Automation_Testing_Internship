@@ -1,4 +1,4 @@
-const { BaseClass } = require('../BaseClass/BaseClass.spec.js');
+const { BaseClass } = require('../BaseClass/BaseClass.js');
 
 export class PageObject extends BaseClass{
     constructor(page, expect ) {

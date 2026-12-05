@@ -1,4 +1,4 @@
-import { PageObject } from "../PageObject/PageObject.spec";
+import { PageObject } from "../PageObject/PageObject.js";
 
 export class PageAction extends PageObject{
     constructor(page, expect) {
