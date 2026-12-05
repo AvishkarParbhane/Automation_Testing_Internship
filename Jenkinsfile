@@ -79,19 +79,13 @@ pipeline {
 
         // Stage 5: Execute Tests
 
-        stage('Execute Smoke Tests') {
-
-            steps {
-
-                dir('SauceDemoPOMPattern') {
-
-                    bat 'npx playwright test --reporter=html'
-
-                }
-
-            }
-
+       stage('Execute Smoke Tests') {
+    steps {
+        dir('SauceDemoPOMPattern') {
+            bat 'npx playwright test --project=chromium --reporter=html'
         }
+    }
+}
 
     }
 
